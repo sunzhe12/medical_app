@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f9f8">
+<meta name="description" content="药安伴，离线核对多药成分、用药搭配和饮食提醒。仅供演示。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>药安伴 · 离线用药检查</title>
+<link rel="icon" href="icons/brand.svg">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script src="icons/icons.js" defer></script>
+<script src="data.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="ocr.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="bar wrap">
+<button class="logo" data-act="home" aria-label="药安伴首页"><img src="icons/brand.svg" width="38" height="38" alt="">药安伴</button>
+<nav aria-label="主导航"></nav>
+<div class="tools"><button data-act="about" id="offline">本机检查</button><button data-act="font" id="size" aria-label="切换大字模式" aria-pressed="false">A<span>大</span></button><button data-act="profile" id="profile"></button></div>
+</div></header>
+<div id="warning" role="alert"></div>
+<main id="main" class="wrap"></main>
+<footer class="wrap"></footer>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" hidden accept="image/*" capture="environment" id="camera">
+<input type="file" hidden accept="image/*" id="gallery">
+<noscript>本应用需要启用 JavaScript。</noscript>
+</body>
+</html>

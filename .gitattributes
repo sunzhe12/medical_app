@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+
+# Keep bundled assets byte-identical to the files in the demo APK.
+web/** -text
+*.png binary
+*.traineddata binary
+*.wasm binary
+*.apk binary
+*.mp4 binary
